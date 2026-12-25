@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-title-key="title.home" data-desc-key="desc.home">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyMate — Smart Learning Platform for IT Students</title>
+  <meta name="description" content="StudyMate is a free study workspace for IT and Computer Science students: courses, flashcards, quizzes, a weekly planner, a focus timer and progress tracking.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23000'/%3E%3Cpath d='M32 21c-4-3-9-4-14-4v25c5 0 10 1 14 4 4-3 9-4 14-4V17c-5 0-10 1-14 4z' fill='none' stroke='%23fff' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M32 21v25' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H12v16H4.5A2.5 2.5 0 0 0 2 21.5z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H12v16h7.5A2.5 2.5 0 0 1 22 21.5z"/></svg>
+        </span>
+        <span>StudyMate</span>
+      </a>
+
+      <nav aria-label="Main navigation" data-i18n-aria="nav.aria">
+        <ul class="nav-links" id="navLinks">
+          <li><a class="nav-link active" href="index.html" aria-current="page" data-i18n="nav.home">Home</a></li>
+          <li><a class="nav-link" href="courses.html" data-i18n="nav.courses">My Courses</a></li>
+          <li><a class="nav-link" href="revision.html" data-i18n="nav.revision">Smart Revision</a></li>
+          <li><a class="nav-link" href="planner.html" data-i18n="nav.planner">Study Planner</a></li>
+          <li><a class="nav-link" href="progress.html" data-i18n="nav.progress">My Progress</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="lang-btn" id="langToggle" aria-label="Switch language" data-i18n-aria="lang.switchAria">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span id="langLabel">العربية</span>
+        </button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-controls="navLinks" aria-expanded="false" data-i18n-aria="nav.menuAria">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="hero-badge" data-i18n="home.badge">Built for IT &amp; Computer Science students</span>
+          <h1 data-i18n-html="home.titleHtml">Study <span class="hl">smarter</span>, not longer.</h1>
+          <p class="hero-lead" data-i18n="home.lead">StudyMate brings your courses, flashcards, quizzes and study plan into one calm workspace. Organise your week, revise faster and watch your progress grow.</p>
+
+          <div class="hero-actions">
+            <a class="btn" href="courses.html">
+              <span data-i18n="home.ctaCourses">Explore courses</span>
+              <svg class="icon flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a class="btn btn-outline" href="revision.html" data-i18n="home.ctaRevision">Start revising</a>
+          </div>
+
+          <div class="hero-checks">
+            <span class="hero-check">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="16 9 10.5 14.5 8 12"/></svg>
+              <span data-i18n="home.check1">5 core IT courses</span>
+            </span>
+            <span class="hero-check">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="16 9 10.5 14.5 8 12"/></svg>
+              <span data-i18n="home.check2">Interactive flashcards &amp; quiz</span>
+            </span>
+            <span class="hero-check">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="16 9 10.5 14.5 8 12"/></svg>
+              <span data-i18n="home.check3">Progress saved in your browser</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-media-frame">
+            <img src="images/hero-study.jpg" width="1200" height="800" alt="Two university students studying together with laptops and notebooks" data-i18n-alt="home.imgAlt">
+          </div>
+
+          <div class="float-card one">
+            <span class="float-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </span>
+            <div class="float-info">
+              <span class="float-label" data-i18n="float.goalLabel">Weekly goal</span>
+              <strong class="float-value" id="floatGoalText">0 of 8</strong>
+              <div class="bar float-bar" aria-hidden="true"><span id="floatGoalBar"></span></div>
+            </div>
+          </div>
+
+          <div class="float-card two">
+            <span class="float-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="16 9 10.5 14.5 8 12"/></svg>
+            </span>
+            <div class="float-info">
+              <span class="float-label" data-i18n="float.avgLabel">Quiz average</span>
+              <strong class="float-value" id="floatAvgText">—</strong>
+              <span class="float-sub" id="floatAvgSub">No quizzes yet</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS BAND ============ -->
+    <section class="stats-band" aria-label="StudyMate in numbers" data-i18n-aria="stats.aria">
+      <div class="container stats-grid-band">
+        <div class="band-stat">
+          <span class="band-value">5</span>
+          <span class="band-label" data-i18n="stats.courses">Core courses</span>
+        </div>
+        <div class="band-stat">
+          <span class="band-value">10</span>
+          <span class="band-label" data-i18n="stats.cards">Flashcards</span>
+        </div>
+        <div class="band-stat">
+          <span class="band-value">8</span>
+          <span class="band-label" data-i18n="stats.questions">Quiz questions</span>
+        </div>
+        <div class="band-stat">
+          <span class="band-value">100%</span>
+          <span class="band-label" data-i18n="stats.free">Free access</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DASHBOARD OVERVIEW ============ -->
+    <section class="section" id="dashboard">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="dash.eyebrow">Dashboard overview</span>
+            <h2 class="section-title" data-i18n="dash.title">Your study at a glance</h2>
+            <p class="section-lead" data-i18n="dash.lead">Live numbers from your planner, quiz results and focus timer, saved on this device.</p>
+          </div>
+          <a class="section-link" href="progress.html">
+            <span data-i18n="dash.link">Full progress report</span>
+            <svg class="icon flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+
+        <div class="dash-stats">
+          <article class="stat-card">
+            <div class="stat-head">
+              <span class="icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="16 9 10.5 14.5 8 12"/></svg>
+              </span>
+              <span class="stat-label" data-i18n="dash.tasks">Tasks completed</span>
+            </div>
+            <p class="stat-value" id="homeStatTasks">0 / 0</p>
+            <div class="bar" aria-hidden="true"><span id="homeBarTasks"></span></div>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-head">
+              <span class="icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+              </span>
+              <span class="stat-label" data-i18n="dash.rate">Completion rate</span>
+            </div>
+            <p class="stat-value" id="homeStatRate">0%</p>
+            <div class="bar" aria-hidden="true"><span id="homeBarRate"></span></div>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-head">
+              <span class="icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.1L7 22l5-3 5 3-1.2-8.9"/></svg>
+              </span>
+              <span class="stat-label" data-i18n="dash.avg">Quiz average</span>
+            </div>
+            <p class="stat-value" id="homeStatAvg">—</p>
+            <div class="bar" aria-hidden="true"><span id="homeBarAvg"></span></div>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-head">
+              <span class="icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </span>
+              <span class="stat-label" data-i18n="dash.sessions">Focus sessions</span>
+            </div>
+            <p class="stat-value" id="homeStatSessions">0</p>
+            <p class="stat-sub" data-i18n="dash.eachSession">25 minutes per session</p>
+          </article>
+        </div>
+
+        <div class="dash-panels">
+          <div class="panel panel-weekly">
+            <div class="panel-head">
+              <h3 class="panel-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                <span data-i18n="dash.weeklyTitle">This week's goal</span>
+              </h3>
+              <a class="panel-link" href="planner.html">
+                <span data-i18n="dash.weeklyLink">Open planner</span>
+                <svg class="icon flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+            <p class="panel-big">
+              <span class="panel-percent" id="homeWeeklyPercent">0%</span>
+              <span class="panel-text" id="homeWeeklyText"></span>
+            </p>
+            <div class="bar bar-lg bar-light" aria-hidden="true"><span id="homeWeeklyBar"></span></div>
+            <p class="panel-text" data-i18n="dash.weeklyHint">A steady 8 tasks a week keeps every course moving.</p>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <h3 class="panel-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                <span data-i18n="dash.nextTitle">Next study session</span>
+              </h3>
+              <a class="panel-link" href="planner.html">
+                <span data-i18n="dash.nextLink">Plan a task</span>
+                <svg class="icon flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+            <div class="next-box" id="nextSessionBox"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COURSE SUMMARY ============ -->
+    <section class="section section-line" id="courses-overview">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="courseSec.eyebrow">Course summary</span>
+            <h2 class="section-title" data-i18n="courseSec.title">Your core courses</h2>
+            <p class="section-lead" data-i18n="courseSec.lead">Five subjects that build a strong foundation in IT and Computer Science.</p>
+          </div>
+          <a class="section-link" href="courses.html">
+            <span data-i18n="courseSec.all">View all courses</span>
+            <svg class="icon flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+        <div class="course-summary-grid" id="homeCourseGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ UPCOMING STUDY TASKS ============ -->
+    <section class="section section-line" id="upcoming">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="upcoming.eyebrow">Upcoming study tasks</span>
+            <h2 class="section-title" data-i18n="upcoming.title">What's next on your plan</h2>
+            <p class="section-lead" data-i18n="upcoming.lead">Your next unfinished tasks, sorted by date and time.</p>
+          </div>
+          <a class="section-link" href="planner.html">
+            <span data-i18n="upcoming.viewAll">Open planner</span>
+            <svg class="icon flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+        <div class="upcoming-card" id="homeUpcoming"></div>
+      </div>
+    </section>
+
+    <!-- ============ QUICK ACCESS ============ -->
+    <section class="section section-line" id="quick-access">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="quick.eyebrow">Quick access</span>
+            <h2 class="section-title" data-i18n="quick.title">Jump back into studying</h2>
+            <p class="section-lead" data-i18n="quick.lead">Four tools that cover revision, planning, focus and progress.</p>
+          </div>
+        </div>
+
+        <div class="feature-grid">
+          <a class="feature-card" href="revision.html#flashcards">
+            <span class="icon-tile icon-tile-dark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 2h12a2 2 0 0 1 2 2v12"/></svg>
+            </span>
+            <h3 data-i18n="quick.flashTitle">Flashcards</h3>
+            <p data-i18n="quick.flashText">Review key IT concepts one card at a time.</p>
+            <span class="feature-link">
+              <span data-i18n="quick.flashLink">Open flashcards</span>
+              <svg class="flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </span>
+          </a>
+
+          <a class="feature-card" href="revision.html#quiz">
+            <span class="icon-tile icon-tile-dark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.1L7 22l5-3 5 3-1.2-8.9"/></svg>
+            </span>
+            <h3 data-i18n="quick.quizTitle">Practice quiz</h3>
+            <p data-i18n="quick.quizText">Answer multiple-choice questions and get your score at once.</p>
+            <span class="feature-link">
+              <span data-i18n="quick.quizLink">Start quiz</span>
+              <svg class="flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </span>
+          </a>
+
+          <a class="feature-card" href="planner.html">
+            <span class="icon-tile icon-tile-dark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </span>
+            <h3 data-i18n="quick.planTitle">Study planner</h3>
+            <p data-i18n="quick.planText">Plan your week, tick off tasks and stay on track.</p>
+            <span class="feature-link">
+              <span data-i18n="quick.planLink">Open planner</span>
+              <svg class="flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </span>
+          </a>
+
+          <a class="feature-card" href="planner.html#timer">
+            <span class="icon-tile icon-tile-dark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </span>
+            <h3 data-i18n="quick.timerTitle">Focus timer</h3>
+            <p data-i18n="quick.timerText">Work in focused 25-minute sessions with short breaks.</p>
+            <span class="feature-link">
+              <span data-i18n="quick.timerLink">Start focusing</span>
+              <svg class="flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-card">
+          <div>
+            <h2 data-i18n="cta.title">Make this week count.</h2>
+            <p data-i18n="cta.text">Plan three focused sessions and see the difference in your next quiz.</p>
+          </div>
+          <a class="btn btn-light" href="planner.html">
+            <span data-i18n="cta.btn">Open study planner</span>
+            <svg class="icon flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="index.html">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H12v16H4.5A2.5 2.5 0 0 0 2 21.5z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H12v16h7.5A2.5 2.5 0 0 1 22 21.5z"/></svg>
+          </span>
+          <span>StudyMate</span>
+        </a>
+        <p class="footer-about" data-i18n="footer.about">StudyMate brings courses, flashcards, quizzes and a weekly study plan into one calm workspace built for IT and Computer Science students.</p>
+      </div>
+
+      <div>
+        <p class="footer-title" data-i18n="footer.explore">Explore</p>
+        <ul class="footer-list">
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="courses.html" data-i18n="nav.courses">My Courses</a></li>
+          <li><a href="revision.html" data-i18n="nav.revision">Smart Revision</a></li>
+          <li><a href="planner.html" data-i18n="nav.planner">Study Planner</a></li>
+          <li><a href="progress.html" data-i18n="nav.progress">My Progress</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-title" data-i18n="footer.tools">Study tools</p>
+        <ul class="footer-list">
+          <li><a href="revision.html#flashcards" data-i18n="footer.tool.flashcards">Flashcards</a></li>
+          <li><a href="revision.html#quiz" data-i18n="footer.tool.quiz">Practice quiz</a></li>
+          <li><a href="planner.html#timer" data-i18n="footer.tool.timer">Focus timer</a></li>
+          <li><a href="progress.html#contact" data-i18n="footer.tool.contact">Contact &amp; feedback</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span class="js-year">2026</span> StudyMate. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      <p data-i18n="footer.note">Built for IT and Computer Science students.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
